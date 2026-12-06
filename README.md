@@ -136,3 +136,7 @@ those pages in WordPress).
 ## 1.0.14
 
 - Releases come from GitHub: a merge to `main` copies the theme to the server, and the page cache is cleared once when the new code arrives. See `RELEASING.md`.
+
+## 1.0.15
+
+- Deploy test: one extra full stop after the home page intro text, added in the stylesheet. To be removed after the test.

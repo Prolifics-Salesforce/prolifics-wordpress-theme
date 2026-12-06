@@ -10,3 +10,5 @@
 /* 1.0.8: no sideways scrolling on narrow phones; top-bar links are at least 24px tall to tap (WCAG 2.2, 2.5.8). */
 html,body{overflow-x:clip}
 .util a{display:inline-flex;align-items:center;min-height:24px}
+/* 1.0.15: deploy test. Adds one extra full stop after the home page intro text. Remove after the test. */
+body.top .h-copy>.lead::after{content:"."}
