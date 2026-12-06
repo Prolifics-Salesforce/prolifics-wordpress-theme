@@ -16,7 +16,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-define( 'PROLIFICS_VERSION', '1.0.14' );
+define( 'PROLIFICS_VERSION', '1.0.15' );
 define( 'PROLIFICS_DIR', get_template_directory() );
 
 foreach ( array( 'core', 'render', 'library', 'single', 'hubspot', 'hubspot-sync', 'lead', 'editor', 'admin', 'import', 'polish', 'harden' ) as $pl_file ) {
