@@ -1,0 +1,12 @@
+/* Accessibility overrides (theme 1.0.3). Loaded last. Small-print greys and blues darkened to pass WCAG AA (4.5:1). */
+:root{--mut2:#666D7A;--cyd:#0070AB}
+.ftr-o,.ftr-l{color:rgba(255,255,255,.6)}
+.cf-p a,.talk-n a{text-decoration:underline;text-underline-offset:2px}
+/* Images given width/height numbers by inc/polish.php keep their natural sizing unless a rule says otherwise. */
+:where(img[data-wh]){width:auto;height:auto}
+/* Stand-ins for the web fonts while they load: Arial resized to Inter's proportions, so nothing jumps (no layout shift). */
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:107.3%;ascent-override:90.25%;descent-override:22.47%;line-gap-override:0%}
+@font-face{font-family:"Inter Tight Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:96.7%;ascent-override:100.19%;descent-override:24.95%;line-gap-override:0%}
+/* 1.0.8: no sideways scrolling on narrow phones; top-bar links are at least 24px tall to tap (WCAG 2.2, 2.5.8). */
+html,body{overflow-x:clip}
+.util a{display:inline-flex;align-items:center;min-height:24px}

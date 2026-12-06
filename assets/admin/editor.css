@@ -1,0 +1,28 @@
+/* Prolifics page content editor (WordPress admin) */
+.pl-ed-title{font-size:16px;margin:22px 0 8px;padding:0}
+.pl-editor{margin:0 0 20px}
+.pl-ed-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;position:sticky;top:32px;z-index:5;background:#f0f0f1;padding:10px 0}
+.pl-ed-bar input[type=search]{flex:1 1 320px;max-width:520px;min-height:36px}
+.pl-ed-count{color:#50575e}
+.pl-ed-g{background:#fff;border:1px solid #c3c4c7;margin:0 0 8px;border-radius:3px}
+.pl-ed-g>summary{cursor:pointer;padding:12px 14px;font-weight:600;font-size:14px;list-style-position:inside}
+.pl-ed-g>summary small{font-weight:400;color:#646970;margin-left:8px}
+.pl-ed-g>summary .pl-ed-dot{display:none;margin-left:8px;color:#b26200;font-weight:400}
+.pl-ed-g.changed>summary .pl-ed-dot{display:inline}
+.pl-ed-g[open]>summary{border-bottom:1px solid #dcdcde}
+.pl-ed-rows{padding:6px 14px 14px}
+.pl-ed-f{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 14px;align-items:start;padding:7px 0;border-bottom:1px solid #f0f0f1}
+.pl-ed-f:last-child{border-bottom:0}
+.pl-ed-f label{color:#50575e;font-size:12.5px;padding-top:7px}
+.pl-ed-f input[type=text],.pl-ed-f textarea{width:100%;margin:0;font-size:14px}
+.pl-ed-f textarea{min-height:58px;line-height:1.45}
+.pl-ed-f.url input{font-family:Consolas,Monaco,monospace;font-size:12.5px;color:#1d4b8f}
+.pl-ed-f.sub label{padding-left:14px}
+.pl-ed-f.changed label{color:#b26200;font-weight:600}
+.pl-ed-f.changed input,.pl-ed-f.changed textarea{border-color:#dba617;box-shadow:0 0 0 1px #dba617}
+.pl-ed-hint{grid-column:2;margin:0;color:#646970;font-size:12px}
+.pl-ed-img{display:flex;gap:12px;align-items:center}
+.pl-ed-img img{width:84px;height:56px;object-fit:contain;background:#f6f7f7 linear-gradient(45deg,#e2e4e7 25%,transparent 25%,transparent 75%,#e2e4e7 75%) 0 0/12px 12px;border:1px solid #dcdcde;flex:none}
+.pl-ed-img input{flex:1;min-width:0}
+.pl-ed-f[hidden],.pl-ed-g[hidden]{display:none}
+@media (max-width:782px){.pl-ed-f{grid-template-columns:1fr}.pl-ed-f label{padding-top:0}.pl-ed-hint{grid-column:1}.pl-ed-bar{top:46px}}

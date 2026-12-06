@@ -1,0 +1,112 @@
+/* @end-light-hero */
+/* dark sections: brand navy instead of black */
+.fde{background:linear-gradient(160deg,var(--deep) 0%,var(--deep2) 100%)}
+.grp,.cta{background:var(--deep)}
+.ftr{background:var(--deep)}
+.cs,.it{background:var(--deep)}
+.btn-p{background:var(--navy)}.btn-p:hover{background:var(--cyd)}
+/* 48 fill (22 Nov 2026): the photo layer spans the whole numeral so the 8 is never clipped, and is zoomed less so it stays sharp */
+.n48-l{right:0;bottom:0;background-size:135% auto}
+@keyframes kb{from{background-size:150% auto;background-position:42% 45%}to{background-size:122% auto;background-position:55% 55%}}
+/* light and dark switch in the header of pages with the 48 hero (29 Nov 2026) */
+.thm{margin-left:auto;display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;flex:none}
+.thm button{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--mut);transition:background .2s,color .2s}
+.thm button svg{width:18px;height:18px}
+.thm button:hover{color:var(--navy)}
+.thm button[aria-pressed=true]{background:var(--navy);color:#fff}
+.thm+.hdr-cta{margin-left:0}.thm~.burger{margin-left:0}
+.dk .top .thm{border-color:rgba(255,255,255,.28)}
+.dk .top .thm button{color:rgba(255,255,255,.7)}.dk .top .thm button:hover{color:#fff}
+.dk .top .thm button[aria-pressed=true]{background:#fff;color:#0B0F1A}
+@media (prefers-reduced-motion:reduce){.thm button{transition:none}}
+/* hero photos come from two variables set per layer: --bg, and --bgs for phones (30 Nov 2026, see hero() in build_home.py) */
+.n48-l,.wash{background-image:var(--bg)}
+@media (max-width:820px){.n48-l,.wash{background-image:var(--bgs,var(--bg))}}
+/* Static client logo grid (22 Nov 2026), shared by the home page and inner pages. Even 6 column wall, generous rows,
+   monochrome until hover. Replaces the scrolling marquee. */
+.lgw{background:#FAFAF8;border-bottom:1px solid var(--line);padding:88px 0 96px}
+.lgw-h{text-align:center;font-family:var(--disp);font-weight:600;font-size:clamp(26px,2.6vw,40px);letter-spacing:-.03em;color:var(--navy);line-height:1.15}
+.lgw-s{text-align:center;color:var(--mut);margin-top:10px;font-size:15.5px}
+.lgw-g{display:grid;grid-template-columns:repeat(6,1fr);row-gap:64px;column-gap:24px;margin-top:72px;align-items:center}
+.lgw-g li{display:flex;justify-content:center;align-items:center;min-height:48px}
+.lgw-g img{width:auto;max-width:160px;object-fit:contain;filter:grayscale(1) contrast(.9);opacity:.6;transition:filter .35s,opacity .35s,transform .35s var(--ease)}
+.lgw-g li:hover img{filter:none;opacity:1;transform:translateY(-2px)}
+.js .lgw-g [data-r]{transform:translateY(14px)}
+@media (max-width:1024px){.lgw{padding:72px 0}.lgw-g{grid-template-columns:repeat(4,1fr);row-gap:48px;margin-top:52px}}
+@media (max-width:720px){.lgw{padding:56px 0 60px}.lgw-g{grid-template-columns:repeat(3,1fr);row-gap:36px;column-gap:16px;margin-top:40px}
+ .lgw-g img{max-width:96px;max-height:30px}}
+/* Industry wall (23 Nov 2026): tabs by industry, a 150+ tile, a starred note on group-company clientele */
+.lgw-tl{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:28px}
+.lgw-t{font-size:14px;font-weight:500;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:var(--navy);background:#fff;transition:all .2s}
+.lgw-t:hover{border-color:var(--navy)}.lgw-t.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.lgw-tl+.lgw-g,.lgw-g{margin-top:56px}
+.lgw-g[hidden]{display:none}
+.lgw-more{flex-direction:column;gap:2px;text-align:center}
+.lgw-more b{font-family:var(--disp);font-size:30px;font-weight:700;letter-spacing:-.04em;color:var(--navy);line-height:1}
+.lgw-more span{font-size:12.5px;color:var(--mut);line-height:1.35;max-width:150px}
+.lgw-more sup,.lgw-n sup,.ls-in sup{color:var(--cyd);font-weight:600}
+.lgw-n{text-align:center;font-size:13px;color:var(--mut);margin-top:44px}
+.ls-n{grid-column:1/-1;font-size:12.5px;color:var(--mut)}
+/* group company logos */
+.glogo{display:flex;align-items:center;justify-content:center;flex:none;width:150px;height:72px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.glogo img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.grp2 li{align-items:center}
+.gl li{align-items:center}.gl li .glogo.d{width:150px;height:64px;border-color:transparent}
+@media (max-width:720px){.lgw-tl{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;margin:22px -16px 0;padding:0 16px 4px;scrollbar-width:none}.lgw-t{flex:none}
+ .lgw-g{margin-top:32px}.lgw-more b{font-size:24px}.glogo{width:120px;height:60px}}
+/* group company pages (23 Nov 2026) */
+.gcards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.gcard{display:flex;flex-direction:column;gap:10px;padding:30px;border:1px solid var(--line);background:#fff;transition:border-color .25s,box-shadow .25s,transform .3s var(--ease)}
+.gcard:hover{border-color:var(--navy);box-shadow:0 30px 60px -36px rgba(0,24,74,.35);transform:translateY(-3px)}
+.gcard-l{display:flex;align-items:center;height:64px;margin-bottom:6px}.gcard-l img{max-height:56px;max-width:220px;width:auto;object-fit:contain}
+.gcard-k{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--cyd)}
+.gcard b{font-family:var(--disp);font-size:22px;color:var(--navy);line-height:1.25}.gcard-d{color:var(--mut);font-size:15px;flex:1}
+.gcard .lnk{align-self:flex-start;margin-top:8px}
+.g-hl{display:inline-flex;align-items:center;height:64px;padding:10px 16px;background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:22px}
+.g-hl img{max-height:44px;width:auto}
+.src{font-size:12px;color:var(--cyd);border-bottom:1px dotted currentColor;margin-left:4px;white-space:nowrap}
+.pchips .pchip{cursor:default}
+@media (max-width:720px){.gcards{grid-template-columns:1fr}.gcard{padding:22px}}
+/* Cookie consent banner and settings dialog (27 Nov 2026). Equal Accept and Reject buttons; no cookie wall. */
+.cmp{position:fixed;left:24px;bottom:24px;z-index:90;width:min(460px,calc(100vw - 32px));background:#fff;color:var(--text);border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 18px 50px rgba(0,24,74,.18);padding:22px 22px 20px;font-size:14px;line-height:1.55}
+.cmp-h{font-family:var(--disp);font-weight:600;font-size:17px;letter-spacing:-.01em;color:var(--navy);margin-bottom:6px}
+.cmp-p{color:#3D4556}.cmp-p a,.cmp-card p a{color:var(--navy);text-decoration:underline;text-underline-offset:2px;font-weight:600}
+.cmp-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cmp-btn{flex:1 1 auto;min-height:44px;padding:0 18px;border-radius:999px;background:var(--navy);color:#fff;font-weight:600;font-size:14px;white-space:nowrap;transition:background .2s}
+.cmp-btn:hover{background:#0077B6}
+.cmp-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}.cmp-ghost:hover{background:#F2F5FA;color:var(--navy)}
+.cmp-dlg{position:fixed;inset:0;z-index:95;background:rgba(0,16,48,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.cmp-dlg[hidden]{display:none}
+.cmp-card{background:#fff;color:var(--text);border-radius:18px;width:min(620px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:28px;font-size:14px;line-height:1.55}
+.cmp-card h2{font-size:26px;letter-spacing:-.02em;color:var(--navy);margin-bottom:8px}
+.cmp-card>p{color:#3D4556}
+.cmp-l{margin-top:18px;border-top:1px solid var(--line)}
+.cmp-l li{display:flex;gap:16px;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.cmp-l b{display:block;font-size:15px;color:var(--navy)}.cmp-l li span:not(.cmp-on){color:#5A6273;font-size:13.5px}
+.cmp-on{flex:none;font-size:12.5px;font-weight:600;color:#147A4A;background:#E3F6EC;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.cmp-sw{flex:none;position:relative;width:52px;height:30px;cursor:pointer}
+.cmp-sw input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;z-index:1}
+.cmp-sw span{position:absolute;inset:0;border-radius:999px;background:#C9CED8;transition:background .2s}
+.cmp-sw span:after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s}
+.cmp-sw input:checked+span{background:var(--navy)}.cmp-sw input:checked+span:after{transform:translateX(22px)}
+.cmp-sw input:focus-visible+span{outline:2px solid var(--cy);outline-offset:3px}
+.cmp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html.cmp-lock{overflow:hidden}
+.ftr-l button.cmp-open{display:inline-block;padding:8px 0;font-size:13px;color:inherit}.ftr-l button.cmp-open:hover{color:#fff}
+.privn{font-size:13px;color:#5A6273;margin-top:12px}.privn a{color:var(--navy);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:600px){.cmp{left:16px;right:16px;bottom:16px;width:auto;padding:16px 16px 14px}.cmp-p{font-size:13.5px}.cmp-btn{flex:1 1 calc(50% - 4px)}.cmp-ghost{flex-basis:100%}.cmp-card{padding:22px}}
+@media (prefers-reduced-motion:reduce){.cmp-sw span,.cmp-sw span:after,.cmp-btn{transition:none}}
+/* UK page: data protection panel */
+.dp{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.dp-c{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);padding:26px 26px 24px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.dp-c h3{font-size:21px;color:var(--navy);letter-spacing:-.015em}.dp-c p{color:var(--mut);font-size:15px}
+.dp-a{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}.dp-a .btn{margin-top:0;height:46px}
+@media (max-width:900px){.dp{grid-template-columns:1fr}}
+/* legal documents: privacy notice and cookie policy */
+.legal h2{font-size:clamp(24px,2.2vw,32px)}.legal h3{font-size:19px;color:var(--navy);margin:26px 0 8px}
+.legal p,.legal li{color:#2E3647;font-size:16px;line-height:1.7}.legal p+p{margin-top:12px}
+.legal ul.dots{list-style:disc;padding-left:22px;margin:10px 0}.legal ul.dots li{margin:6px 0}
+.legal a:not(.lnk):not(.btn){color:var(--navy);text-decoration:underline;text-underline-offset:2px}
+.legal .tbl{margin:14px 0}.legal .upd{font-size:14px;color:var(--mut)}
+.legal .todo{background:#FFF4DB;color:#8A5A00;font-weight:600;padding:1px 6px;border-radius:4px}

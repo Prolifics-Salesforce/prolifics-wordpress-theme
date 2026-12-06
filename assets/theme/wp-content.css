@@ -1,0 +1,24 @@
+/* Content written in the WordPress editor (articles, events, simple pages) inside the site's article layout. */
+.rs-body img,.hp-body img{max-width:100%;height:auto}
+.rs-body figure,.hp-body figure{margin:0 0 24px}
+.rs-body figcaption,.hp-body figcaption{font-size:14px;color:var(--mut,#5B6477);margin-top:8px}
+.rs-body h2,.hp-body h2{font-size:clamp(24px,2.2vw,32px);letter-spacing:-.02em;line-height:1.2;color:var(--navy,#001F5B);margin:40px 0 14px}
+.rs-body h3,.hp-body h3{font-size:22px;letter-spacing:-.015em;line-height:1.25;color:var(--navy,#001F5B);margin:32px 0 12px}
+.rs-body h4,.hp-body h4{font-size:18px;color:var(--navy,#001F5B);margin:26px 0 10px}
+.rs-body .alignleft{float:left;margin:6px 28px 18px 0;max-width:50%}
+.rs-body .alignright{float:right;margin:6px 0 18px 28px;max-width:50%}
+.rs-body .aligncenter{margin-left:auto;margin-right:auto;display:block;text-align:center}
+.rs-body .alignwide,.rs-body .alignfull{max-width:100%}
+.rs-body .wp-block-buttons{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 24px}
+.rs-body .wp-block-button__link{display:inline-flex;align-items:center;background:var(--navy,#001F5B);color:#fff;border-radius:999px;padding:13px 26px;font-weight:600;font-size:15px;text-decoration:none;border:0}
+.rs-body .wp-block-button.is-style-outline .wp-block-button__link{background:transparent;color:var(--navy,#001F5B);border:1px solid var(--navy,#001F5B)}
+.rs-body .wp-block-quote,.rs-body blockquote{border-left:3px solid var(--cy,#00AEEF);padding:4px 0 4px 22px;margin:0 0 24px;color:var(--navy,#001F5B);font-size:1.08em}
+.rs-body .wp-block-separator,.rs-body hr{border:0;border-top:1px solid var(--line,#E3E6EC);margin:36px 0}
+.rs-body .wp-block-embed,.rs-body .wp-block-video{margin:0 0 28px}
+.rs-body .wp-block-embed iframe{max-width:100%}
+.rs-body .wp-block-table table{width:100%;border-collapse:collapse}
+.rs-body .wp-block-columns{display:flex;flex-wrap:wrap;gap:28px;margin:0 0 24px}
+.rs-body .wp-block-column{flex:1 1 240px;min-width:0}
+.rs-body:after{content:"";display:table;clear:both}
+.rs-body .wp-block-file{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 24px}
+.rs-body .wp-block-file__button{background:var(--navy,#001F5B);color:#fff;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:600;text-decoration:none}

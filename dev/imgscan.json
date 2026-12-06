@@ -1,0 +1,1168 @@
+{
+ "prolifics-logo-white.png": {
+  "w": 158,
+  "h": 24,
+  "n": 888,
+  "hidden": 444,
+  "unsized": 0,
+  "fit": {
+   "fill": 1
+  }
+ },
+ "prolifics-logo.png": {
+  "w": 116,
+  "h": 40,
+  "n": 444,
+  "hidden": 0,
+  "unsized": 0,
+  "fit": {
+   "fill": 1
+  }
+ },
+ "img/i_bank.webp": {
+  "w": 1264,
+  "h": 556,
+  "n": 512,
+  "hidden": 444,
+  "unsized": 512,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/i_hosp_arch_4.webp": {
+  "w": 1264,
+  "h": 482,
+  "n": 516,
+  "hidden": 444,
+  "unsized": 516,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/i_aerial_port_2.webp": {
+  "w": 1264,
+  "h": 611,
+  "n": 496,
+  "hidden": 444,
+  "unsized": 496,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/i_powerlines_1.webp": {
+  "w": 1264,
+  "h": 611,
+  "n": 532,
+  "hidden": 444,
+  "unsized": 532,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/i_columns_5.webp": {
+  "w": 1264,
+  "h": 482,
+  "n": 524,
+  "hidden": 444,
+  "unsized": 524,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/i_dome_5.webp": {
+  "w": 1264,
+  "h": 482,
+  "n": 500,
+  "hidden": 444,
+  "unsized": 500,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/i_edu.webp": {
+  "w": 1264,
+  "h": 482,
+  "n": 484,
+  "hidden": 444,
+  "unsized": 484,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/i_emerging.webp": {
+  "w": 1264,
+  "h": 482,
+  "n": 492,
+  "hidden": 444,
+  "unsized": 492,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/promo.webp": {
+  "w": 764,
+  "h": 611,
+  "n": 464,
+  "hidden": 444,
+  "unsized": 464,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r06.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 24,
+  "hidden": 0,
+  "unsized": 24,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/sp_eval.webp": {
+  "w": 444,
+  "h": 279,
+  "n": 24,
+  "hidden": 0,
+  "unsized": 24,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/team2.webp": {
+  "w": 764,
+  "h": 611,
+  "n": 24,
+  "hidden": 0,
+  "unsized": 24,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r01.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 24,
+  "hidden": 0,
+  "unsized": 24,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cs_intealth.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 28,
+  "hidden": 0,
+  "unsized": 28,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "clients/intealth.svg": {
+  "w": 150,
+  "h": 36,
+  "n": 88,
+  "hidden": 44,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "img/r15.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 20,
+  "hidden": 0,
+  "unsized": 20,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r10.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 32,
+  "hidden": 0,
+  "unsized": 32,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cs_cmc.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 20,
+  "hidden": 0,
+  "unsized": 20,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "clients/cmc-energy-services.png": {
+  "w": 150,
+  "h": 36,
+  "n": 80,
+  "hidden": 44,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "img/p_sn.webp": {
+  "w": 764,
+  "h": 667,
+  "n": 16,
+  "hidden": 8,
+  "unsized": 16,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "clients/mastercard.svg": {
+  "w": 79,
+  "h": 49,
+  "n": 92,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/mckesson.svg": {
+  "w": 200,
+  "h": 30,
+  "n": 136,
+  "hidden": 44,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/gsk.svg": {
+  "w": 116,
+  "h": 36,
+  "n": 108,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/santander.png": {
+  "w": 143,
+  "h": 29,
+  "n": 104,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/nhs.png": {
+  "w": 101,
+  "h": 41,
+  "n": 104,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/aviva.png": {
+  "w": 70,
+  "h": 49,
+  "n": 104,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/sky.png": {
+  "w": 80,
+  "h": 49,
+  "n": 100,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/fujitsu.png": {
+  "w": 96,
+  "h": 45,
+  "n": 92,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/broadridge.svg": {
+  "w": 168,
+  "h": 36,
+  "n": 108,
+  "hidden": 44,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/horizon-bcbs-nj.png": {
+  "w": 200,
+  "h": 30,
+  "n": 116,
+  "hidden": 44,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/asos.png": {
+  "w": 121,
+  "h": 35,
+  "n": 104,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/zions-bancorporation.svg": {
+  "w": 140,
+  "h": 28,
+  "n": 48,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/close-brothers.png": {
+  "w": 140,
+  "h": 28,
+  "n": 56,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/bank-leumi.png": {
+  "w": 97,
+  "h": 28,
+  "n": 52,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/icbc.png": {
+  "w": 0,
+  "h": 0,
+  "n": 44,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/rac.svg": {
+  "w": 200,
+  "h": 30,
+  "n": 84,
+  "hidden": 44,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/emblemhealth.png": {
+  "w": 140,
+  "h": 28,
+  "n": 48,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/intuitive-surgical.svg": {
+  "w": 70,
+  "h": 28,
+  "n": 48,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/cancer-research-uk.svg": {
+  "w": 73,
+  "h": 28,
+  "n": 60,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/bmi-healthcare.png": {
+  "w": 96,
+  "h": 28,
+  "n": 56,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/public-health-england.png": {
+  "w": 45,
+  "h": 28,
+  "n": 104,
+  "hidden": 88,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/insolvency-service.svg": {
+  "w": 150,
+  "h": 36,
+  "n": 84,
+  "hidden": 44,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/bristol-city-council.png": {
+  "w": 28,
+  "h": 28,
+  "n": 60,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/queen-mary-university-of-london.svg": {
+  "w": 0,
+  "h": 0,
+  "n": 44,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/royal-museums-greenwich.png": {
+  "w": 65,
+  "h": 28,
+  "n": 56,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/motability-operations.svg": {
+  "w": 79,
+  "h": 28,
+  "n": 56,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/nutrien.svg": {
+  "w": 150,
+  "h": 28,
+  "n": 56,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/american-bureau-of-shipping.svg": {
+  "w": 150,
+  "h": 36,
+  "n": 68,
+  "hidden": 44,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/watts-water-technologies.png": {
+  "w": 112,
+  "h": 28,
+  "n": 52,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/teradyne.svg": {
+  "w": 190,
+  "h": 29,
+  "n": 96,
+  "hidden": 88,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/wates.png": {
+  "w": 101,
+  "h": 28,
+  "n": 52,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "clients/group/deloitte.png": {
+  "w": 140,
+  "h": 28,
+  "n": 48,
+  "hidden": 44,
+  "unsized": 0,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "img/globe.webp": {
+  "w": 1920,
+  "h": 1929,
+  "n": 48,
+  "hidden": 0,
+  "unsized": 48,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/e2000.webp": {
+  "w": 444,
+  "h": 469,
+  "n": 28,
+  "hidden": 0,
+  "unsized": 28,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r04.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 16,
+  "hidden": 0,
+  "unsized": 16,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/g_catalog.webp": {
+  "w": 444,
+  "h": 285,
+  "n": 40,
+  "hidden": 0,
+  "unsized": 40,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/sp_build.webp": {
+  "w": 444,
+  "h": 469,
+  "n": 32,
+  "hidden": 0,
+  "unsized": 32,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/p_sap.webp": {
+  "w": 764,
+  "h": 667,
+  "n": 20,
+  "hidden": 8,
+  "unsized": 20,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cs_mckesson.webp": {
+  "w": 764,
+  "h": 583,
+  "n": 40,
+  "hidden": 0,
+  "unsized": 40,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "group/castaliaz.png": {
+  "w": 87,
+  "h": 56,
+  "n": 32,
+  "hidden": 0,
+  "unsized": 32,
+  "fit": {
+   "contain": 1,
+   "fill": 1
+  }
+ },
+ "img/r09.webp": {
+  "w": 764,
+  "h": 667,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r02.webp": {
+  "w": 764,
+  "h": 611,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/g_chip.webp": {
+  "w": 444,
+  "h": 469,
+  "n": 44,
+  "hidden": 0,
+  "unsized": 44,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/p_qe.webp": {
+  "w": 764,
+  "h": 667,
+  "n": 16,
+  "hidden": 8,
+  "unsized": 16,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r12.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 20,
+  "hidden": 0,
+  "unsized": 20,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cs_rac.webp": {
+  "w": 764,
+  "h": 583,
+  "n": 28,
+  "hidden": 0,
+  "unsized": 28,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cs_insolvency.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 20,
+  "hidden": 0,
+  "unsized": 20,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r11.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 12,
+  "hidden": 0,
+  "unsized": 12,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r05.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 20,
+  "hidden": 0,
+  "unsized": 20,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cs_abs.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 12,
+  "hidden": 0,
+  "unsized": 12,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/p_fde.webp": {
+  "w": 764,
+  "h": 667,
+  "n": 16,
+  "hidden": 8,
+  "unsized": 16,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/k_relay.webp": {
+  "w": 444,
+  "h": 278,
+  "n": 40,
+  "hidden": 0,
+  "unsized": 40,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/p_bt.webp": {
+  "w": 764,
+  "h": 667,
+  "n": 16,
+  "hidden": 8,
+  "unsized": 16,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cs_horizon.webp": {
+  "w": 764,
+  "h": 540,
+  "n": 20,
+  "hidden": 0,
+  "unsized": 20,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cs_broadridge.webp": {
+  "w": 403,
+  "h": 252,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r03.webp": {
+  "w": 764,
+  "h": 611,
+  "n": 16,
+  "hidden": 0,
+  "unsized": 16,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/p_app.webp": {
+  "w": 764,
+  "h": 667,
+  "n": 16,
+  "hidden": 0,
+  "unsized": 16,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/p_ai.webp": {
+  "w": 764,
+  "h": 667,
+  "n": 16,
+  "hidden": 8,
+  "unsized": 16,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r13.webp": {
+  "w": 403,
+  "h": 252,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/r07.webp": {
+  "w": 403,
+  "h": 252,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/g_knot.webp": {
+  "w": 764,
+  "h": 327,
+  "n": 12,
+  "hidden": 0,
+  "unsized": 12,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "group/tier-2-consulting.png": {
+  "w": 114,
+  "h": 56,
+  "n": 32,
+  "hidden": 0,
+  "unsized": 32,
+  "fit": {
+   "fill": 1,
+   "contain": 1
+  }
+ },
+ "group/prolifics-testing.png": {
+  "w": 280,
+  "h": 44,
+  "n": 32,
+  "hidden": 0,
+  "unsized": 32,
+  "fit": {
+   "fill": 1,
+   "contain": 1
+  }
+ },
+ "group/enable-consulting.webp": {
+  "w": 124,
+  "h": 56,
+  "n": 28,
+  "hidden": 0,
+  "unsized": 28,
+  "fit": {
+   "fill": 1,
+   "contain": 1
+  }
+ },
+ "people/satya-bolli.webp": {
+  "w": 403,
+  "h": 443,
+  "n": 12,
+  "hidden": 0,
+  "unsized": 12,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "people/greg-hodgkinson.webp": {
+  "w": 403,
+  "h": 443,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "people/biju-s-nair.webp": {
+  "w": 403,
+  "h": 443,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "people/chetan-bolli.webp": {
+  "w": 403,
+  "h": 443,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "people/ravi-thalluri.webp": {
+  "w": 403,
+  "h": 443,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "people/kalyan-ganjam.webp": {
+  "w": 403,
+  "h": 443,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "people/rakesh-kurchkulla.webp": {
+  "w": 403,
+  "h": 443,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "group/prolifics.png": {
+  "w": 120,
+  "h": 30,
+  "n": 20,
+  "hidden": 0,
+  "unsized": 20,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "img/p_sf.webp": {
+  "w": 764,
+  "h": 430,
+  "n": 12,
+  "hidden": 8,
+  "unsized": 12,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/fde_team.webp": {
+  "w": 560,
+  "h": 624,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/sp_base.webp": {
+  "w": 372,
+  "h": 279,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/sp_live.webp": {
+  "w": 372,
+  "h": 279,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/k_light.webp": {
+  "w": 764,
+  "h": 611,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/g_rowing.webp": {
+  "w": 403,
+  "h": 285,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "partners/ibm.svg": {
+  "w": 89,
+  "h": 36,
+  "n": 16,
+  "hidden": 0,
+  "unsized": 16,
+  "fit": {
+   "contain": 1,
+   "fill": 1
+  }
+ },
+ "partners/salesforce.svg": {
+  "w": 51,
+  "h": 36,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/servicenow.svg": {
+  "w": 150,
+  "h": 34,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/sap.svg": {
+  "w": 73,
+  "h": 36,
+  "n": 16,
+  "hidden": 0,
+  "unsized": 16,
+  "fit": {
+   "contain": 1,
+   "fill": 1
+  }
+ },
+ "partners/microsoft.svg": {
+  "w": 150,
+  "h": 34,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/boomi.svg": {
+  "w": 100,
+  "h": 36,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/aws.svg": {
+  "w": 60,
+  "h": 36,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/mulesoft.svg": {
+  "w": 121,
+  "h": 36,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/databricks.png": {
+  "w": 150,
+  "h": 34,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/red-hat.svg": {
+  "w": 150,
+  "h": 35,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/snowflake.png": {
+  "w": 150,
+  "h": 36,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/google-cloud.png": {
+  "w": 150,
+  "h": 34,
+  "n": 8,
+  "hidden": 0,
+  "unsized": 8,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/edb.png": {
+  "w": 106,
+  "h": 36,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "partners/tricentis.png": {
+  "w": 150,
+  "h": 31,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "contain": 1
+  }
+ },
+ "img/k_summit.webp": {
+  "w": 764,
+  "h": 611,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ },
+ "img/cta.webp": {
+  "w": 2074,
+  "h": 946,
+  "n": 4,
+  "hidden": 0,
+  "unsized": 4,
+  "fit": {
+   "cover": 1
+  }
+ }
+}

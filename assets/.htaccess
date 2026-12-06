@@ -1,0 +1,11 @@
+# Prolifics theme: let browsers keep images, fonts, styles and scripts (Apache hosting such as cPanel).
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresDefault "access plus 1 year"
+</IfModule>
+<IfModule mod_headers.c>
+Header set Cache-Control "public, max-age=31536000"
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/css application/javascript image/svg+xml application/json
+</IfModule>

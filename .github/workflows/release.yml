@@ -1,0 +1,92 @@
+name: Check, deploy and release
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.ver.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          coverage: none
+      - name: PHP syntax check
+        run: |
+          set -e
+          find . -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l > /dev/null
+      - name: Version numbers agree
+        id: ver
+        run: |
+          set -e
+          css=$(grep -m1 -oP '^Version:\s*\K[0-9.]+' style.css)
+          php=$(grep -m1 -oP "PROLIFICS_VERSION',\s*'\K[0-9.]+" functions.php)
+          echo "style.css $css, functions.php $php"
+          test -n "$css" && test "$css" = "$php"
+          grep -q "^## $css\$" README.md || { echo "README.md has no notes for $css"; exit 1; }
+          echo "version=$css" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stamp the release
+        run: echo "${{ needs.check.outputs.version }}-${GITHUB_SHA::12}" > .deploy
+      - name: Copy the theme to the server
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          server-dir: ${{ vars.FTP_DIR || './' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            dev/**
+            RELEASING.md
+            **/__pycache__/**
+      - name: Check the site answers
+        run: |
+          sleep 20
+          code=$(curl -s -o /dev/null -w '%{http_code}' -L "${{ vars.SITE_URL || 'https://edicvlsi.com/' }}")
+          echo "Home page returned $code"
+          test "$code" = "200"
+
+  release:
+    needs: [check, deploy]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tag and publish the release if this version is new
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VER: ${{ needs.check.outputs.version }}
+        run: |
+          set -e
+          if gh release view "v$VER" > /dev/null 2>&1; then
+            echo "Release v$VER already exists; nothing to publish."
+            exit 0
+          fi
+          mkdir -p build/prolifics
+          rsync -a --exclude .git --exclude .github --exclude build --exclude RELEASING.md ./ build/prolifics/
+          (cd build && zip -qr "prolifics-wordpress-theme-$VER.zip" prolifics)
+          awk -v v="## $VER" '$0==v{f=1;next} /^## /{f=0} f' README.md > notes.md
+          gh release create "v$VER" "build/prolifics-wordpress-theme-$VER.zip" --target "$GITHUB_SHA" --title "Prolifics theme $VER" --notes-file notes.md

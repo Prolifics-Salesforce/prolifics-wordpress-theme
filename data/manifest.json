@@ -1,0 +1,646 @@
+{
+ "pages": [
+  {
+   "key": "home",
+   "path": "",
+   "title": "Home",
+   "fields": 787
+  },
+  {
+   "key": "about",
+   "path": "about",
+   "title": "About Us",
+   "fields": 259
+  },
+  {
+   "key": "ai",
+   "path": "ai",
+   "title": "AI",
+   "fields": 315
+  },
+  {
+   "key": "contact",
+   "path": "contact",
+   "title": "Contact",
+   "fields": 134
+  },
+  {
+   "key": "cookie-policy",
+   "path": "cookie-policy",
+   "title": "Cookie Policy",
+   "fields": 74
+  },
+  {
+   "key": "cookies",
+   "path": "cookies",
+   "title": "Cookie policy",
+   "fields": 65
+  },
+  {
+   "key": "events",
+   "path": "events",
+   "title": "Events",
+   "fields": 9
+  },
+  {
+   "key": "group",
+   "path": "group",
+   "title": "Group companies",
+   "fields": 196
+  },
+  {
+   "key": "industries",
+   "path": "industries",
+   "title": "Industries",
+   "fields": 179
+  },
+  {
+   "key": "legal-notice",
+   "path": "legal-notice",
+   "title": "Legal Notice (Impressum)",
+   "fields": 32
+  },
+  {
+   "key": "partnerships",
+   "path": "partnerships",
+   "title": "Partnerships",
+   "fields": 138
+  },
+  {
+   "key": "privacy-policy",
+   "path": "privacy-policy",
+   "title": "Privacy Policy",
+   "fields": 60
+  },
+  {
+   "key": "resources",
+   "path": "resources",
+   "title": "Resources",
+   "fields": 20
+  },
+  {
+   "key": "services",
+   "path": "services",
+   "title": "Services",
+   "fields": 437
+  },
+  {
+   "key": "thank-you",
+   "path": "thank-you",
+   "title": "Thank you",
+   "fields": 12
+  },
+  {
+   "key": "uk",
+   "path": "uk",
+   "title": "United Kingdom",
+   "fields": 649
+  },
+  {
+   "key": "about--careers",
+   "path": "about/careers",
+   "title": "Careers",
+   "fields": 78
+  },
+  {
+   "key": "about--esg",
+   "path": "about/esg",
+   "title": "ESG Vision",
+   "fields": 54
+  },
+  {
+   "key": "about--leadership",
+   "path": "about/leadership",
+   "title": "Leadership",
+   "fields": 61
+  },
+  {
+   "key": "about--locations",
+   "path": "about/locations",
+   "title": "Locations",
+   "fields": 116
+  },
+  {
+   "key": "about--social-impact",
+   "path": "about/social-impact",
+   "title": "Social Impact",
+   "fields": 54
+  },
+  {
+   "key": "group--castaliaz",
+   "path": "group/castaliaz",
+   "title": "Castaliaz",
+   "fields": 143
+  },
+  {
+   "key": "group--enable-consulting",
+   "path": "group/enable-consulting",
+   "title": "Enable Consulting",
+   "fields": 124
+  },
+  {
+   "key": "group--prolifics-testing",
+   "path": "group/prolifics-testing",
+   "title": "Prolifics Testing",
+   "fields": 191
+  },
+  {
+   "key": "group--tier-2-consulting",
+   "path": "group/tier-2-consulting",
+   "title": "Tier 2 Consulting",
+   "fields": 116
+  },
+  {
+   "key": "industries--banking",
+   "path": "industries/banking",
+   "title": "Banking & Finance",
+   "fields": 154
+  },
+  {
+   "key": "industries--emerging-markets",
+   "path": "industries/emerging-markets",
+   "title": "Emerging Markets",
+   "fields": 137
+  },
+  {
+   "key": "industries--energy",
+   "path": "industries/energy",
+   "title": "Energy & Utilities",
+   "fields": 130
+  },
+  {
+   "key": "industries--government",
+   "path": "industries/government",
+   "title": "Government & Public Sector",
+   "fields": 150
+  },
+  {
+   "key": "industries--healthcare",
+   "path": "industries/healthcare",
+   "title": "Healthcare & Life Sciences",
+   "fields": 150
+  },
+  {
+   "key": "industries--higher-ed",
+   "path": "industries/higher-ed",
+   "title": "Higher Education",
+   "fields": 82
+  },
+  {
+   "key": "industries--legal",
+   "path": "industries/legal",
+   "title": "Legal Sector",
+   "fields": 122
+  },
+  {
+   "key": "industries--retail",
+   "path": "industries/retail",
+   "title": "Retail, CPG & Logistics",
+   "fields": 150
+  },
+  {
+   "key": "services--accessibility",
+   "path": "services/accessibility",
+   "title": "Accessibility & Compliance",
+   "fields": 148
+  },
+  {
+   "key": "services--agentforce",
+   "path": "services/agentforce",
+   "title": "Agentforce Implementation",
+   "fields": 139
+  },
+  {
+   "key": "services--agentforce-training",
+   "path": "services/agentforce-training",
+   "title": "Agentforce Training",
+   "fields": 202
+  },
+  {
+   "key": "services--ai-led-ops",
+   "path": "services/ai-led-ops",
+   "title": "AI-Led Operations",
+   "fields": 135
+  },
+  {
+   "key": "services--ai-maturity",
+   "path": "services/ai-maturity",
+   "title": "AI Maturity & Readiness",
+   "fields": 163
+  },
+  {
+   "key": "services--ai-services",
+   "path": "services/ai-services",
+   "title": "AI & Data",
+   "fields": 513
+  },
+  {
+   "key": "services--ai-test-automation",
+   "path": "services/ai-test-automation",
+   "title": "AI Test Automation",
+   "fields": 148
+  },
+  {
+   "key": "services--aiaas",
+   "path": "services/aiaas",
+   "title": "AI as a Service (AIaaS)",
+   "fields": 157
+  },
+  {
+   "key": "services--analytics",
+   "path": "services/analytics",
+   "title": "Analytics",
+   "fields": 157
+  },
+  {
+   "key": "services--api-dev",
+   "path": "services/api-dev",
+   "title": "API Development & Management",
+   "fields": 171
+  },
+  {
+   "key": "services--api-managed",
+   "path": "services/api-managed",
+   "title": "API Managed Services",
+   "fields": 169
+  },
+  {
+   "key": "services--app-management",
+   "path": "services/app-management",
+   "title": "Application Management",
+   "fields": 172
+  },
+  {
+   "key": "services--app-services",
+   "path": "services/app-services",
+   "title": "Application & Cloud",
+   "fields": 531
+  },
+  {
+   "key": "services--appsec",
+   "path": "services/appsec",
+   "title": "Application Security",
+   "fields": 171
+  },
+  {
+   "key": "services--bpa",
+   "path": "services/bpa",
+   "title": "Business Process Automation",
+   "fields": 169
+  },
+  {
+   "key": "services--business-transformation",
+   "path": "services/business-transformation",
+   "title": "Business Transformation",
+   "fields": 372
+  },
+  {
+   "key": "services--cloud",
+   "path": "services/cloud",
+   "title": "Cloud",
+   "fields": 169
+  },
+  {
+   "key": "services--cloud-migration",
+   "path": "services/cloud-migration",
+   "title": "Cloud Migration & Integration",
+   "fields": 169
+  },
+  {
+   "key": "services--custom-ai",
+   "path": "services/custom-ai",
+   "title": "Custom AI Development",
+   "fields": 160
+  },
+  {
+   "key": "services--data-ai",
+   "path": "services/data-ai",
+   "title": "Data & AI",
+   "fields": 197
+  },
+  {
+   "key": "services--data-assessment",
+   "path": "services/data-assessment",
+   "title": "Data Assessment",
+   "fields": 157
+  },
+  {
+   "key": "services--data-engineering",
+   "path": "services/data-engineering",
+   "title": "Data Engineering",
+   "fields": 164
+  },
+  {
+   "key": "services--data-governance",
+   "path": "services/data-governance",
+   "title": "Data & AI Governance",
+   "fields": 157
+  },
+  {
+   "key": "services--data-managed",
+   "path": "services/data-managed",
+   "title": "Data & AI Managed Services",
+   "fields": 157
+  },
+  {
+   "key": "services--data-management",
+   "path": "services/data-management",
+   "title": "Data Management",
+   "fields": 157
+  },
+  {
+   "key": "services--database-migration",
+   "path": "services/database-migration",
+   "title": "Database Migration",
+   "fields": 171
+  },
+  {
+   "key": "services--devops",
+   "path": "services/devops",
+   "title": "DevOps",
+   "fields": 172
+  },
+  {
+   "key": "services--devops-platform",
+   "path": "services/devops-platform",
+   "title": "DevOps & Platform Engineering",
+   "fields": 172
+  },
+  {
+   "key": "services--erp-modernization",
+   "path": "services/erp-modernization",
+   "title": "ERP Modernization",
+   "fields": 149
+  },
+  {
+   "key": "services--fde-ai-engineering",
+   "path": "services/fde-ai-engineering",
+   "title": "FDE AI Engineering",
+   "fields": 336
+  },
+  {
+   "key": "services--generative-ai",
+   "path": "services/generative-ai",
+   "title": "Generative AI",
+   "fields": 165
+  },
+  {
+   "key": "services--innovation-aas",
+   "path": "services/innovation-aas",
+   "title": "Innovation as a Service",
+   "fields": 141
+  },
+  {
+   "key": "services--integration-strategy",
+   "path": "services/integration-strategy",
+   "title": "Integration Strategy",
+   "fields": 173
+  },
+  {
+   "key": "services--legacy-modernisation",
+   "path": "services/legacy-modernisation",
+   "title": "Modernize Legacy Apps",
+   "fields": 169
+  },
+  {
+   "key": "services--managed-testing",
+   "path": "services/managed-testing",
+   "title": "Managed Testing Services",
+   "fields": 151
+  },
+  {
+   "key": "services--maturity-assessments",
+   "path": "services/maturity-assessments",
+   "title": "Maturity Assessments",
+   "fields": 169
+  },
+  {
+   "key": "services--microservices",
+   "path": "services/microservices",
+   "title": "Microservices Architecture",
+   "fields": 169
+  },
+  {
+   "key": "services--mlops",
+   "path": "services/mlops",
+   "title": "MLOps",
+   "fields": 159
+  },
+  {
+   "key": "services--performance-engineering",
+   "path": "services/performance-engineering",
+   "title": "Performance Engineering",
+   "fields": 151
+  },
+  {
+   "key": "services--platform-engineering",
+   "path": "services/platform-engineering",
+   "title": "Platform Engineering",
+   "fields": 169
+  },
+  {
+   "key": "services--pov-poc-pot",
+   "path": "services/pov-poc-pot",
+   "title": "PoV / PoC / PoT",
+   "fields": 143
+  },
+  {
+   "key": "services--process-optimisation",
+   "path": "services/process-optimisation",
+   "title": "Process Optimization",
+   "fields": 143
+  },
+  {
+   "key": "services--qa",
+   "path": "services/qa",
+   "title": "Quality Engineering",
+   "fields": 423
+  },
+  {
+   "key": "services--s4hana",
+   "path": "services/s4hana",
+   "title": "S/4HANA Implementation & Migration",
+   "fields": 151
+  },
+  {
+   "key": "services--salesforce",
+   "path": "services/salesforce",
+   "title": "Salesforce",
+   "fields": 526
+  },
+  {
+   "key": "services--sap",
+   "path": "services/sap",
+   "title": "SAP and ERP",
+   "fields": 448
+  },
+  {
+   "key": "services--sap-ai",
+   "path": "services/sap-ai",
+   "title": "Joule & SAP Business AI",
+   "fields": 149
+  },
+  {
+   "key": "services--sap-btp",
+   "path": "services/sap-btp",
+   "title": "SAP BTP & Integration",
+   "fields": 151
+  },
+  {
+   "key": "services--sap-testing",
+   "path": "services/sap-testing",
+   "title": "SAP Testing & Managed Services",
+   "fields": 149
+  },
+  {
+   "key": "services--sdlc-automation",
+   "path": "services/sdlc-automation",
+   "title": "SDLC Automation",
+   "fields": 169
+  },
+  {
+   "key": "services--servicenow",
+   "path": "services/servicenow",
+   "title": "ServiceNow",
+   "fields": 438
+  },
+  {
+   "key": "services--sf-agent-governance",
+   "path": "services/sf-agent-governance",
+   "title": "Agent Governance & Trust",
+   "fields": 160
+  },
+  {
+   "key": "services--sf-aiforce",
+   "path": "services/sf-aiforce",
+   "title": "AIforce: Claude, Slack & Coworker",
+   "fields": 161
+  },
+  {
+   "key": "services--sf-clouds",
+   "path": "services/sf-clouds",
+   "title": "Sales, Service & Marketing Cloud",
+   "fields": 160
+  },
+  {
+   "key": "services--sf-data360",
+   "path": "services/sf-data360",
+   "title": "Data 360",
+   "fields": 160
+  },
+  {
+   "key": "services--sf-implementation",
+   "path": "services/sf-implementation",
+   "title": "Implementation & Migration Services",
+   "fields": 157
+  },
+  {
+   "key": "services--sf-industries",
+   "path": "services/sf-industries",
+   "title": "Industry Clouds",
+   "fields": 160
+  },
+  {
+   "key": "services--sf-integration",
+   "path": "services/sf-integration",
+   "title": "Integration & Automation Services",
+   "fields": 160
+  },
+  {
+   "key": "services--sf-optimisation",
+   "path": "services/sf-optimisation",
+   "title": "Optimization & Managed Services",
+   "fields": 157
+  },
+  {
+   "key": "services--sn-action-fabric",
+   "path": "services/sn-action-fabric",
+   "title": "Action Fabric & MCP",
+   "fields": 134
+  },
+  {
+   "key": "services--sn-ai-agents",
+   "path": "services/sn-ai-agents",
+   "title": "Now Assist & AI Specialists",
+   "fields": 137
+  },
+  {
+   "key": "services--sn-ai-control-tower",
+   "path": "services/sn-ai-control-tower",
+   "title": "AI Control Tower",
+   "fields": 137
+  },
+  {
+   "key": "services--sn-build",
+   "path": "services/sn-build",
+   "title": "App Engine & Build Agent",
+   "fields": 134
+  },
+  {
+   "key": "services--sn-crm",
+   "path": "services/sn-crm",
+   "title": "Autonomous CRM & CSM",
+   "fields": 134
+  },
+  {
+   "key": "services--sn-employee",
+   "path": "services/sn-employee",
+   "title": "HR Service Delivery & Employee",
+   "fields": 134
+  },
+  {
+   "key": "services--sn-implementation",
+   "path": "services/sn-implementation",
+   "title": "Implementation, Upgrades & Managed Services",
+   "fields": 134
+  },
+  {
+   "key": "services--sn-itsm",
+   "path": "services/sn-itsm",
+   "title": "ITSM, ITOM & AIOps",
+   "fields": 134
+  },
+  {
+   "key": "services--sn-otto",
+   "path": "services/sn-otto",
+   "title": "ServiceNow Otto",
+   "fields": 134
+  },
+  {
+   "key": "services--sn-security",
+   "path": "services/sn-security",
+   "title": "Security & Risk",
+   "fields": 134
+  },
+  {
+   "key": "services--testing-for-ai",
+   "path": "services/testing-for-ai",
+   "title": "Testing for AI",
+   "fields": 146
+  },
+  {
+   "key": "uk--privacy-notice",
+   "path": "uk/privacy-notice",
+   "title": "UK privacy notice",
+   "fields": 128
+  }
+ ],
+ "css": [
+  "c-01245975.css",
+  "c-4296e7c8.css",
+  "c-4b05298b.css",
+  "c-4ee955ad.css",
+  "c-79166ee8.css",
+  "c-90c24e82.css",
+  "c-f1585bab.css",
+  "c-f6594e38.css"
+ ],
+ "js": [
+  "j-0f2cd642.js",
+  "j-10feb8de.js",
+  "j-1218319a.js",
+  "j-964171db.js",
+  "j-e850bdfa.js",
+  "j-ffa5fc3f.js"
+ ]
+}
