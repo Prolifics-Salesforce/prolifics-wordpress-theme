@@ -140,3 +140,7 @@ those pages in WordPress).
 ## 1.0.15
 
 - Deploy test: one extra full stop after the home page intro text, added in the stylesheet. To be removed after the test.
+
+## 1.0.16
+
+- Removes the 1.0.15 deploy test: the extra full stop after the intro text on the home and UK pages is gone.
